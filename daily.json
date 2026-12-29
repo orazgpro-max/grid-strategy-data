@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:14:24.701Z",
+  "generatedAt": "2026-12-29T08:23:23.355Z",
   "coins": {
     "ETCUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.826Z",
+        "fetchedAt": "2026-12-29T08:23:04.495Z",
         "sourceAt": null,
         "source": "https://github.com/etclabscore/core-geth",
         "data": {
           "repo": "etclabscore/core-geth",
           "archived": false,
-          "pushedAt": "2026-12-27T12:59:14Z"
+          "pushedAt": "2026-12-28T20:51:05Z"
         },
         "note": ""
       },
@@ -21,13 +21,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:08.179Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.183Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1177894.8296,
-          "spread": 0.002134471718249877,
+          "quoteVolume24h": 1412243.8748,
+          "spread": 0.002143622722400812,
           "liquid": true,
           "monitoring": false
         },
@@ -41,13 +41,13 @@
     "BTCUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:14.118Z",
+        "fetchedAt": "2026-12-29T08:23:04.813Z",
         "sourceAt": null,
         "source": "https://github.com/bitcoin/bitcoin",
         "data": {
           "repo": "bitcoin/bitcoin",
           "archived": false,
-          "pushedAt": "2026-12-26T23:35:35Z"
+          "pushedAt": "2026-12-29T06:49:50Z"
         },
         "note": ""
       },
@@ -57,13 +57,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:12.007Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.012Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 993109839.6142828,
-          "spread": 2.0825898925534123e-7,
+          "quoteVolume24h": 938000140.674833,
+          "spread": 2.0566256910928282e-7,
           "liquid": true,
           "monitoring": false
         },
@@ -77,7 +77,7 @@
     "ETHUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:14.430Z",
+        "fetchedAt": "2026-12-29T08:23:05.158Z",
         "sourceAt": null,
         "source": "https://github.com/ethereum/go-ethereum",
         "data": {
@@ -89,27 +89,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:14.933Z",
+        "fetchedAt": "2026-12-29T08:23:05.772Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/ethereum",
         "data": {
           "kind": "chain",
           "slug": "Ethereum",
-          "tvl": 33508301694.7337,
-          "fees24h": 110984,
+          "tvl": 33406394968.54393,
+          "fees24h": 199492,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:12.003Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.006Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 409059023.489374,
-          "spread": 0.000006532681371726494,
+          "quoteVolume24h": 368534271.986703,
+          "spread": 0.000006418629430051961,
           "liquid": true,
           "monitoring": false
         },
@@ -123,39 +123,39 @@
     "BNBUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:15.197Z",
+        "fetchedAt": "2026-12-29T08:23:06.152Z",
         "sourceAt": null,
         "source": "https://github.com/bnb-chain/bsc",
         "data": {
           "repo": "bnb-chain/bsc",
           "archived": false,
-          "pushedAt": "2026-12-28T07:38:10Z"
+          "pushedAt": "2026-12-29T08:03:35Z"
         },
         "note": ""
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:15.767Z",
+        "fetchedAt": "2026-12-29T08:23:06.758Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/bsc",
         "data": {
           "kind": "chain",
           "slug": "BSC",
-          "tvl": 3521142578.7533207,
-          "fees24h": 238189,
+          "tvl": 3564475156.6718907,
+          "fees24h": 295944,
           "revenue24h": null
         },
         "note": "Данные сети BSC, не бизнеса Binance. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.829Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:01.792Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 33087886.1448,
-          "spread": 0.00022048285745788278,
+          "quoteVolume24h": 27778919.9122,
+          "spread": 0.00021656740660535515,
           "liquid": true,
           "monitoring": false
         },
@@ -169,7 +169,7 @@
     "SOLUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:16.077Z",
+        "fetchedAt": "2026-12-29T08:23:07.083Z",
         "sourceAt": null,
         "source": "https://github.com/anza-xyz/agave",
         "data": {
@@ -181,27 +181,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:16.257Z",
+        "fetchedAt": "2026-12-29T08:23:07.696Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/solana",
         "data": {
           "kind": "chain",
           "slug": "Solana",
-          "tvl": 4055788088.3327923,
-          "fees24h": 256565,
+          "tvl": 4105232480.602663,
+          "fees24h": 292793,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.623Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.577Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 118283086.26178,
-          "spread": 0.00017092556191775085,
+          "quoteVolume24h": 92214301.00754,
+          "spread": 0.00016729401923877893,
           "liquid": true,
           "monitoring": false
         },
@@ -215,39 +215,39 @@
     "POLUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:16.542Z",
+        "fetchedAt": "2026-12-29T08:23:07.999Z",
         "sourceAt": null,
         "source": "https://github.com/0xPolygon/bor",
         "data": {
           "repo": "0xPolygon/bor",
           "archived": false,
-          "pushedAt": "2026-12-23T10:42:05Z"
+          "pushedAt": "2026-12-29T04:25:22Z"
         },
         "note": "Bor; не Heimdall и не весь AggLayer."
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:17.048Z",
+        "fetchedAt": "2026-12-29T08:23:08.603Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/polygon",
         "data": {
           "kind": "chain",
           "slug": "Polygon",
-          "tvl": 601528494.5113534,
-          "fees24h": 23403,
+          "tvl": 601586422.9894645,
+          "fees24h": 23311,
           "revenue24h": null
         },
         "note": "Polygon PoS, не весь AggLayer. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:08.577Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:22:50.704Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1478612.375088,
-          "spread": 0.0005479952507078682,
+          "quoteVolume24h": 1594191.620853,
+          "spread": 0.0003601008282318902,
           "liquid": true,
           "monitoring": false
         },
@@ -261,7 +261,7 @@
     "UNIUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:17.312Z",
+        "fetchedAt": "2026-12-29T08:23:08.983Z",
         "sourceAt": null,
         "source": "https://github.com/Uniswap/v4-core",
         "data": {
@@ -273,27 +273,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:17.486Z",
+        "fetchedAt": "2026-12-29T08:23:10.268Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/uniswap",
         "data": {
           "kind": "protocol",
           "slug": "uniswap",
-          "tvl": 2669945409.6225324,
-          "fees24h": 1016972.5800000001,
+          "tvl": 2684081671.3694015,
+          "fees24h": 1261489.3199999998,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:12.055Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.013Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 19333076.79053,
-          "spread": 0.0002277126266652246,
+          "quoteVolume24h": 20134076.24735,
+          "spread": 0.00021429336762015337,
           "liquid": true,
           "monitoring": false
         },
@@ -307,39 +307,39 @@
     "APTUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:17.757Z",
+        "fetchedAt": "2026-12-29T08:23:10.584Z",
         "sourceAt": null,
         "source": "https://github.com/aptos-labs/aptos-core",
         "data": {
           "repo": "aptos-labs/aptos-core",
           "archived": false,
-          "pushedAt": "2026-12-28T00:03:03Z"
+          "pushedAt": "2026-12-29T01:39:08Z"
         },
         "note": ""
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:18.259Z",
+        "fetchedAt": "2026-12-29T08:23:11.173Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/aptos",
         "data": {
           "kind": "chain",
           "slug": "Aptos",
-          "tvl": 26290991.36591893,
-          "fees24h": 1819,
+          "tvl": 26352285.346843053,
+          "fees24h": 1917,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:10.489Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:22:56.783Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1656061.085746,
-          "spread": 0.0006191950464395603,
+          "quoteVolume24h": 1662081.075791,
+          "spread": 0.0003051106025934065,
           "liquid": true,
           "monitoring": false
         },
@@ -361,13 +361,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:12.240Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.315Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 55211846.04936,
-          "spread": 0.0001304035991393219,
+          "quoteVolume24h": 69791318.91258,
+          "spread": 0.00013153567905292864,
           "liquid": true,
           "monitoring": false
         },
@@ -381,7 +381,7 @@
     "OPUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:18.499Z",
+        "fetchedAt": "2026-12-29T08:23:11.603Z",
         "sourceAt": null,
         "source": "https://github.com/ethereum-optimism/optimism",
         "data": {
@@ -393,27 +393,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:18.637Z",
+        "fetchedAt": "2026-12-29T08:23:12.191Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/op-mainnet",
         "data": {
           "kind": "chain",
           "slug": "OP Mainnet",
-          "tvl": 389193456.485961,
-          "fees24h": 1266,
+          "tvl": 399060783.9577659,
+          "fees24h": 1523,
           "revenue24h": null
         },
         "note": "Только OP Mainnet, не вся Superchain. Газ оплачивается ETH. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:09.259Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.002Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1287932.050301,
-          "spread": 0.001684919966301649,
+          "quoteVolume24h": 1648963.862753,
+          "spread": 0.0016273393002440345,
           "liquid": true,
           "monitoring": false
         },
@@ -427,39 +427,39 @@
     "SUIUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:18.941Z",
+        "fetchedAt": "2026-12-29T08:23:12.511Z",
         "sourceAt": null,
         "source": "https://github.com/MystenLabs/sui",
         "data": {
           "repo": "MystenLabs/sui",
           "archived": false,
-          "pushedAt": "2026-12-24T14:26:38Z"
+          "pushedAt": "2026-12-28T18:53:07Z"
         },
         "note": ""
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:19.101Z",
+        "fetchedAt": "2026-12-29T08:23:13.105Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/sui",
         "data": {
           "kind": "chain",
           "slug": "Sui",
-          "tvl": 381160976.24242556,
-          "fees24h": 4525,
+          "tvl": 392003963.8686311,
+          "fees24h": 9278,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.994Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.227Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 10038237.75328,
-          "spread": 0.00018316695668099456,
+          "quoteVolume24h": 10821006.50256,
+          "spread": 0.00017922752934868718,
           "liquid": true,
           "monitoring": false
         },
@@ -481,7 +481,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -501,7 +501,7 @@
     "AAVEUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:19.403Z",
+        "fetchedAt": "2026-12-29T08:23:13.441Z",
         "sourceAt": null,
         "source": "https://github.com/aave/aave-v4",
         "data": {
@@ -513,27 +513,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:19.923Z",
+        "fetchedAt": "2026-12-29T08:23:13.639Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/aave",
         "data": {
           "kind": "protocol",
           "slug": "aave",
-          "tvl": 14350110977.839022,
-          "fees24h": 965923,
+          "tvl": 14215679289.948069,
+          "fees24h": 969913,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.737Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.056Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 4204196.91563,
-          "spread": 0.00010976345974430731,
+          "quoteVolume24h": 7222529.48409,
+          "spread": 0.0002077922077923141,
           "liquid": true,
           "monitoring": false
         },
@@ -547,7 +547,7 @@
     "ARBUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:20.236Z",
+        "fetchedAt": "2026-12-29T08:23:13.975Z",
         "sourceAt": null,
         "source": "https://github.com/OffchainLabs/nitro",
         "data": {
@@ -559,27 +559,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:20.373Z",
+        "fetchedAt": "2026-12-29T08:23:14.586Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/arbitrum",
         "data": {
           "kind": "chain",
           "slug": "Arbitrum",
-          "tvl": 1094653079.5542777,
-          "fees24h": 9212,
+          "tvl": 1105814300.8286734,
+          "fees24h": 11938,
           "revenue24h": null
         },
         "note": "Arbitrum One. Газ оплачивается ETH; это не доход держателя ARB. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.092Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:01.390Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 4662387.97601,
-          "spread": 0.0010422094841063352,
+          "quoteVolume24h": 4642175.55208,
+          "spread": 0.001015744032503838,
           "liquid": true,
           "monitoring": false
         },
@@ -593,39 +593,39 @@
     "AVAXUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:20.640Z",
+        "fetchedAt": "2026-12-29T08:23:14.919Z",
         "sourceAt": null,
         "source": "https://github.com/ava-labs/avalanchego",
         "data": {
           "repo": "ava-labs/avalanchego",
           "archived": false,
-          "pushedAt": "2026-12-27T22:11:28Z"
+          "pushedAt": "2026-12-28T23:22:59Z"
         },
         "note": ""
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:20.781Z",
+        "fetchedAt": "2026-12-29T08:23:15.521Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/avalanche",
         "data": {
           "kind": "chain",
           "slug": "Avalanche",
-          "tvl": 417365536.76484454,
-          "fees24h": 8874,
+          "tvl": 418099526.4058453,
+          "fees24h": 7787,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:10.533Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:22:58.059Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 4236097.44985,
-          "spread": 0.00018061952497070964,
+          "quoteVolume24h": 4947855.49147,
+          "spread": 0.00017861927301961847,
           "liquid": true,
           "monitoring": false
         },
@@ -647,13 +647,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:09.960Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:22:57.853Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1981667.70346,
-          "spread": 0.0002563116749967679,
+          "quoteVolume24h": 2203539.161118,
+          "spread": 0.00025519969376048104,
           "liquid": true,
           "monitoring": false
         },
@@ -667,39 +667,39 @@
     "LINKUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:21.099Z",
+        "fetchedAt": "2026-12-29T08:23:15.839Z",
         "sourceAt": null,
         "source": "https://github.com/smartcontractkit/chainlink",
         "data": {
           "repo": "smartcontractkit/chainlink",
           "archived": false,
-          "pushedAt": "2026-12-27T00:16:12Z"
+          "pushedAt": "2026-12-29T08:15:09Z"
         },
         "note": ""
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:21.327Z",
+        "fetchedAt": "2026-12-29T08:23:16.474Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/chainlink",
         "data": {
           "kind": "protocol",
           "slug": "chainlink",
-          "tvl": 1713058563.7020266,
-          "fees24h": 233,
+          "tvl": 1712991190.1077173,
+          "fees24h": 0,
           "revenue24h": null
         },
         "note": "TVL продуктов Chainlink, главным образом CCIP. Это не стоимость средств, защищаемых оракулами (TVS). Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.424Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.351Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 7791032.50733,
-          "spread": 0.00013403927350718237,
+          "quoteVolume24h": 8962658.51604,
+          "spread": 0.00013146650890689986,
           "liquid": true,
           "monitoring": false
         },
@@ -713,7 +713,7 @@
     "ATOMUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:21.611Z",
+        "fetchedAt": "2026-12-29T08:23:16.812Z",
         "sourceAt": null,
         "source": "https://github.com/cosmos/gaia",
         "data": {
@@ -725,27 +725,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:21.756Z",
+        "fetchedAt": "2026-12-29T08:23:17.403Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/cosmoshub",
         "data": {
           "kind": "chain",
           "slug": "CosmosHub",
-          "tvl": 80621.52123915493,
-          "fees24h": 62.6,
+          "tvl": 80562.8308953283,
+          "fees24h": 76.18,
           "revenue24h": null
         },
         "note": "Только Cosmos Hub, не экосистема Cosmos/IBC и не объём стейкинга ATOM. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:13:59.927Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:22:56.717Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 653926.19342,
-          "spread": 0.002232142857142859,
+          "quoteVolume24h": 902689.92565,
+          "spread": 0.0010995052226498085,
           "liquid": false,
           "monitoring": false
         },
@@ -759,7 +759,7 @@
     "PENDLEUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:22.019Z",
+        "fetchedAt": "2026-12-29T08:23:17.710Z",
         "sourceAt": null,
         "source": "https://github.com/pendle-finance/pendle-core-v2-public",
         "data": {
@@ -771,28 +771,28 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:22.535Z",
+        "fetchedAt": "2026-12-29T08:23:18.931Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/pendle",
         "data": {
           "kind": "protocol",
           "slug": "pendle",
-          "tvl": 468434418.7805442,
-          "fees24h": 9969,
+          "tvl": 466842823.27272266,
+          "fees24h": 92731,
           "revenue24h": null
         },
         "note": "Родительский протокол, включая Pendle V2 и Boros. Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:10.239Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.009Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 929047.2592,
-          "spread": 0.0011019283746556484,
-          "liquid": false,
+          "quoteVolume24h": 2251174.6489,
+          "spread": 0.0010126582278481022,
+          "liquid": true,
           "monitoring": false
         },
         "note": ""
@@ -813,13 +813,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:11.696Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:02.063Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 3328590.93114,
-          "spread": 0.0006865774116030826,
+          "quoteVolume24h": 4265472.73698,
+          "spread": 0.0006736274840012731,
           "liquid": true,
           "monitoring": false
         },
@@ -841,13 +841,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:12.497Z",
-        "sourceAt": "2026-12-28T08:14:08.043Z",
+        "fetchedAt": "2026-12-29T08:23:03.069Z",
+        "sourceAt": "2026-12-29T08:23:00.381Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 3360433.1894,
-          "spread": 0.001417434443656982,
+          "quoteVolume24h": 4172288.72235,
+          "spread": 0.001431639226914819,
           "liquid": true,
           "monitoring": false
         },
@@ -869,13 +869,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:10.152Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:22:47.192Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 458272.21812,
-          "spread": 0.00041519618019512526,
+          "quoteVolume24h": 706033.59699,
+          "spread": 0.0008298755186721653,
           "liquid": false,
           "monitoring": false
         },
@@ -889,7 +889,7 @@
     "FLUIDUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:22.864Z",
+        "fetchedAt": "2026-12-29T08:23:19.268Z",
         "sourceAt": null,
         "source": "https://github.com/Instadapp/fluid-contracts-public",
         "data": {
@@ -901,21 +901,21 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:23.018Z",
+        "fetchedAt": "2026-12-29T08:23:19.915Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/fluid",
         "data": {
           "kind": "protocol",
           "slug": "fluid",
-          "tvl": 729164222.605158,
-          "fees24h": 27120,
+          "tvl": 743782077.4521978,
+          "fees24h": 20856,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -939,13 +939,13 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:23.175Z",
+        "fetchedAt": "2026-12-29T08:23:21.143Z",
         "sourceAt": null,
         "source": "https://defillama.com/protocol/maple-finance",
         "data": {
           "kind": "protocol",
           "slug": "maple-finance",
-          "tvl": 1791062119.422688,
+          "tvl": 1792926317.8289504,
           "fees24h": 0,
           "revenue24h": null
         },
@@ -953,13 +953,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:00.226Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:00.795Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 562123.44991,
-          "spread": 0.0015540015540015987,
+          "quoteVolume24h": 527718.0104,
+          "spread": 0.0014803849000738563,
           "liquid": false,
           "monitoring": false
         },
@@ -973,7 +973,7 @@
     "STRKUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:23.437Z",
+        "fetchedAt": "2026-12-29T08:23:21.436Z",
         "sourceAt": null,
         "source": "https://github.com/starkware-libs/starknet-staking",
         "data": {
@@ -985,27 +985,27 @@
       },
       "defillama": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:23.579Z",
+        "fetchedAt": "2026-12-29T08:23:22.057Z",
         "sourceAt": null,
         "source": "https://defillama.com/chain/starknet",
         "data": {
           "kind": "chain",
           "slug": "Starknet",
-          "tvl": 35153502.44534575,
-          "fees24h": 4357,
+          "tvl": 35127529.76248618,
+          "fees24h": 2459,
           "revenue24h": null
         },
         "note": " Выручка держателей не рассчитывается."
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.238Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.394Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 16459984.2967777,
-          "spread": 0.0001783325902808047,
+          "quoteVolume24h": 13753643.9522108,
+          "spread": 0.00018431480969501545,
           "liquid": true,
           "monitoring": false
         },
@@ -1027,7 +1027,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1055,13 +1055,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:12:16.808Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:01.242Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 139099.842096,
-          "spread": 0.0020449897750512186,
+          "quoteVolume24h": 97549.995096,
+          "spread": 0.0030257186081693167,
           "liquid": false,
           "monitoring": false
         },
@@ -1075,7 +1075,7 @@
     "PROVEUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:23.868Z",
+        "fetchedAt": "2026-12-29T08:23:22.376Z",
         "sourceAt": null,
         "source": "https://github.com/succinctlabs/network",
         "data": {
@@ -1091,13 +1091,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:02.548Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:01.226Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 160675.65162,
-          "spread": 0.002157497303128283,
+          "quoteVolume24h": 127863.82662,
+          "spread": 0.002070393374741117,
           "liquid": false,
           "monitoring": false
         },
@@ -1119,13 +1119,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:11.468Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:01.405Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 133137.726876,
-          "spread": 0.0029717682020802454,
+          "quoteVolume24h": 405930.218545,
+          "spread": 0.0014825796886582053,
           "liquid": false,
           "monitoring": false
         },
@@ -1147,13 +1147,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:05.282Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.291Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 577838.14169,
-          "spread": 0.0007312614259597508,
+          "quoteVolume24h": 592221.29298,
+          "spread": 0.001817851299763605,
           "liquid": false,
           "monitoring": false
         },
@@ -1175,13 +1175,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:07.505Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:22:58.587Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 64476.07512,
-          "spread": 0.0018390804597701168,
+          "quoteVolume24h": 73471.65868,
+          "spread": 0.0017636684303350986,
           "liquid": false,
           "monitoring": false
         },
@@ -1203,7 +1203,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1231,7 +1231,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1259,13 +1259,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.255Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:03.459Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 3396282.40473,
-          "spread": 0.001365187713310619,
+          "quoteVolume24h": 2997310.73649,
+          "spread": 0.001337792642140506,
           "liquid": true,
           "monitoring": false
         },
@@ -1287,13 +1287,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:13:57.808Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.590Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 698130.1166186,
-          "spread": 0.001775252973548782,
+          "quoteVolume24h": 289447.9181335,
+          "spread": 0.0010855798805862943,
           "liquid": false,
           "monitoring": false
         },
@@ -1315,7 +1315,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1343,7 +1343,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1371,13 +1371,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:13:56.368Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:03.368Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 929738.8072556,
-          "spread": 0.0004891171435559466,
+          "quoteVolume24h": 694361.8994582,
+          "spread": 0.0007296607077709832,
           "liquid": false,
           "monitoring": false
         },
@@ -1399,13 +1399,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.007Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.077Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 654328.08881,
-          "spread": 0.0009741841207987237,
+          "quoteVolume24h": 588798.77639,
+          "spread": 0.0009685230024213802,
           "liquid": false,
           "monitoring": false
         },
@@ -1427,13 +1427,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:11.655Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:22:59.165Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 129025.941142,
-          "spread": 0.002691790040376913,
+          "quoteVolume24h": 67800.289688,
+          "spread": 0.0016107382550336184,
           "liquid": false,
           "monitoring": false
         },
@@ -1455,13 +1455,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.494Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.513Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 22778147.559514,
-          "spread": 0.0008254230293025411,
+          "quoteVolume24h": 23975760.418251,
+          "spread": 0.0008146639511201863,
           "liquid": true,
           "monitoring": false
         },
@@ -1483,13 +1483,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:10.099Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.404Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 75002.264931,
-          "spread": 0.0019588638589616374,
+          "quoteVolume24h": 53807.987513,
+          "spread": 0.003937007874015844,
           "liquid": false,
           "monitoring": false
         },
@@ -1511,13 +1511,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:07.869Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:00.554Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 63643.48138,
-          "spread": 0.002063983488132154,
+          "quoteVolume24h": 81363.37171,
+          "spread": 0.00406504065040648,
           "liquid": false,
           "monitoring": false
         },
@@ -1539,13 +1539,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:09.357Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:03.182Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 2042148.37792,
-          "spread": 0.0007339449541283595,
+          "quoteVolume24h": 2444393.07885,
+          "spread": 0.0007074637424831199,
           "liquid": true,
           "monitoring": false
         },
@@ -1567,7 +1567,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1595,14 +1595,14 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:11.241Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.869Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 697559.62412,
-          "spread": 0.0006754474839581978,
-          "liquid": false,
+          "quoteVolume24h": 1436524.36129,
+          "spread": 0.0006651147322913949,
+          "liquid": true,
           "monitoring": false
         },
         "note": ""
@@ -1623,13 +1623,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.164Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:00.111Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 838801.084523,
-          "spread": 0.0005520287054926632,
+          "quoteVolume24h": 998936.003896,
+          "spread": 0.0008011750567499598,
           "liquid": false,
           "monitoring": false
         },
@@ -1651,13 +1651,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.141Z",
-        "sourceAt": "2026-12-28T08:14:12.504Z",
+        "fetchedAt": "2026-12-29T08:23:03.559Z",
+        "sourceAt": "2026-12-29T08:23:02.745Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 17281826.55008,
-          "spread": 0.00014778689130281707,
+          "quoteVolume24h": 15632623.2557,
+          "spread": 0.0001458682809423837,
           "liquid": true,
           "monitoring": false
         },
@@ -1679,13 +1679,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:06.796Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:02.056Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 651328.830412,
-          "spread": 0.0009501187648456327,
+          "quoteVolume24h": 980007.16499,
+          "spread": 0.0009149130832571168,
           "liquid": false,
           "monitoring": false
         },
@@ -1707,7 +1707,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1735,7 +1735,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1763,7 +1763,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1791,7 +1791,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1819,13 +1819,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:00.594Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:01.375Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 302246.411,
-          "spread": 0.001591089896579092,
+          "quoteVolume24h": 441421.7609,
+          "spread": 0.003164556962025325,
           "liquid": false,
           "monitoring": false
         },
@@ -1839,7 +1839,7 @@
     "BERAUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:24.144Z",
+        "fetchedAt": "2026-12-29T08:23:22.707Z",
         "sourceAt": null,
         "source": "https://github.com/berachain/contracts",
         "data": {
@@ -1855,13 +1855,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:11.576Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:00.757Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 435483.1807662,
-          "spread": 0.0031055900621118904,
+          "quoteVolume24h": 348260.6684307,
+          "spread": 0.0029806259314454826,
           "liquid": false,
           "monitoring": false
         },
@@ -1883,7 +1883,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -1911,13 +1911,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:13:57.777Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:58.200Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 453950.780476,
-          "spread": 0.0016963528413909401,
+          "quoteVolume24h": 576448.423618,
+          "spread": 0.0016460905349794997,
           "liquid": false,
           "monitoring": false
         },
@@ -1939,13 +1939,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:11.183Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:01.459Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 340929.69582,
-          "spread": 0.0023391812865496127,
+          "quoteVolume24h": 345629.98453,
+          "spread": 0.0024509803921567625,
           "liquid": false,
           "monitoring": false
         },
@@ -1967,13 +1967,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:11.259Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:02.965Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 78552.7955,
-          "spread": 0.0018331805682859775,
+          "quoteVolume24h": 115228.6321,
+          "spread": 0.003629764065335756,
           "liquid": false,
           "monitoring": false
         },
@@ -1995,13 +1995,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:06.482Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:45.941Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 221788.8474046,
-          "spread": 0.0006686726847207731,
+          "quoteVolume24h": 186615.9711978,
+          "spread": 0.0013245033112583102,
           "liquid": false,
           "monitoring": false
         },
@@ -2023,7 +2023,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2051,7 +2051,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2079,7 +2079,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2107,7 +2107,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2135,7 +2135,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2163,13 +2163,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:13:19.982Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:32.853Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 418820.691414,
-          "spread": 0.000587026709715268,
+          "quoteVolume24h": 213338.552524,
+          "spread": 0.0005657708628005427,
           "liquid": false,
           "monitoring": false
         },
@@ -2183,7 +2183,7 @@
     "MORPHOUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:24.410Z",
+        "fetchedAt": "2026-12-29T08:23:23.022Z",
         "sourceAt": null,
         "source": "https://github.com/morpho-org/morpho-blue",
         "data": {
@@ -2199,14 +2199,14 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:12.220Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:56.734Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 808564.72776,
-          "spread": 0.0006722689075629512,
-          "liquid": false,
+          "quoteVolume24h": 1775525.91003,
+          "spread": 0.0006686726847207555,
+          "liquid": true,
           "monitoring": false
         },
         "note": ""
@@ -2227,13 +2227,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:06.350Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:02.549Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 219152.907497,
-          "spread": 0.0007145409074669235,
+          "quoteVolume24h": 76932.578146,
+          "spread": 0.0013840830449827625,
           "liquid": false,
           "monitoring": false
         },
@@ -2255,13 +2255,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:12.417Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:00.559Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 388602.3947,
-          "spread": 0.0032000000000000917,
+          "quoteVolume24h": 475466.7183,
+          "spread": 0.003189792663476744,
           "liquid": false,
           "monitoring": false
         },
@@ -2283,13 +2283,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:12:45.891Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:45.146Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 541162.683899,
-          "spread": 0.001398014818957121,
+          "quoteVolume24h": 197621.93272,
+          "spread": 0.002200220022002301,
           "liquid": false,
           "monitoring": true
         },
@@ -2311,13 +2311,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:12.241Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:03.276Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 2947377.2811759,
-          "spread": 0.0009254974548819215,
+          "quoteVolume24h": 1752948.7850747,
+          "spread": 0.0010209290454312567,
           "liquid": true,
           "monitoring": true
         },
@@ -2339,7 +2339,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
@@ -2367,13 +2367,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:09.790Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:00.755Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 198794.0447,
-          "spread": 0.0012861736334404917,
+          "quoteVolume24h": 185193.7142,
+          "spread": 0.00127145581691034,
           "liquid": false,
           "monitoring": false
         },
@@ -2395,13 +2395,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:11.904Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:01.354Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1240986.59580838,
-          "spread": 0.003294892915980339,
+          "quoteVolume24h": 1383049.40103309,
+          "spread": 0.00325203252032531,
           "liquid": false,
           "monitoring": false
         },
@@ -2415,13 +2415,13 @@
     "NEARUSDT": {
       "github": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:24.701Z",
+        "fetchedAt": "2026-12-29T08:23:23.355Z",
         "sourceAt": null,
         "source": "https://github.com/near/nearcore",
         "data": {
           "repo": "near/nearcore",
           "archived": false,
-          "pushedAt": "2026-12-26T20:36:23Z"
+          "pushedAt": "2026-12-28T19:45:04Z"
         },
         "note": ""
       },
@@ -2431,13 +2431,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:13.042Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:03.068Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 34066232.5296,
-          "spread": 0.0004788125448886234,
+          "quoteVolume24h": 25524572.7175,
+          "spread": 0.00044974139869590005,
           "liquid": true,
           "monitoring": false
         },
@@ -2459,13 +2459,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:08.078Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:23:01.031Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1695287.548739,
-          "spread": 0.002766251728907398,
+          "quoteVolume24h": 6312307.836798,
+          "spread": 0.002484472049689367,
           "liquid": true,
           "monitoring": false
         },
@@ -2487,13 +2487,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:03.425Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:57.463Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 77117.319126,
-          "spread": 0.00813008130081303,
+          "quoteVolume24h": 89611.035228,
+          "spread": 0.004040404040404052,
           "liquid": false,
           "monitoring": false
         },
@@ -2515,13 +2515,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:13:58.683Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:59.586Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 636275.032475,
-          "spread": 0.001209921355111947,
+          "quoteVolume24h": 611883.66211,
+          "spread": 0.0024721878862792833,
           "liquid": false,
           "monitoring": false
         },
@@ -2543,12 +2543,12 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.304Z",
-        "sourceAt": "2026-12-28T08:14:11.685Z",
+        "fetchedAt": "2026-12-29T08:23:03.682Z",
+        "sourceAt": "2026-12-29T08:22:59.957Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1011100.18231,
+          "quoteVolume24h": 1171269.18765,
           "spread": 0.016000000000000042,
           "liquid": false,
           "monitoring": false
@@ -2571,13 +2571,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.466Z",
-        "sourceAt": "2026-12-28T08:14:11.181Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
+        "sourceAt": "2026-12-29T08:23:03.400Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 1992913.06737,
-          "spread": 0.006920415224913572,
+          "quoteVolume24h": 20771396.33075,
+          "spread": 0.004662004662004634,
           "liquid": false,
           "monitoring": true
         },
@@ -2599,13 +2599,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.466Z",
-        "sourceAt": "2026-12-28T08:14:05.732Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
+        "sourceAt": "2026-12-29T08:23:02.965Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 103386.8048842,
-          "spread": 0.0011740534194306126,
+          "quoteVolume24h": 69542.5307095,
+          "spread": 0.001162115049389918,
           "liquid": false,
           "monitoring": false
         },
@@ -2627,13 +2627,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.466Z",
-        "sourceAt": "2026-12-28T08:14:09.919Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
+        "sourceAt": "2026-12-29T08:22:53.028Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 609424.80707,
-          "spread": 0.006872852233676934,
+          "quoteVolume24h": 187170.44831,
+          "spread": 0.003430531732418504,
           "liquid": false,
           "monitoring": false
         },
@@ -2655,13 +2655,13 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.466Z",
-        "sourceAt": "2026-12-28T08:14:08.607Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
+        "sourceAt": "2026-12-29T08:23:00.642Z",
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
           "active": true,
-          "quoteVolume24h": 132541.172212,
-          "spread": 0.0024242424242423254,
+          "quoteVolume24h": 114855.438236,
+          "spread": 0.0023612750885477194,
           "liquid": false,
           "monitoring": false
         },
@@ -2683,7 +2683,7 @@
       },
       "binance": {
         "status": "ok",
-        "fetchedAt": "2026-12-28T08:14:13.467Z",
+        "fetchedAt": "2026-12-29T08:23:03.807Z",
         "sourceAt": null,
         "source": "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints",
         "data": {
